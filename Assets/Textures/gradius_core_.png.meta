@@ -1,0 +1,2340 @@
+fileFormatVersion: 2
+guid: b0806828f5c1fff409919e2dd5d70b55
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2656667264399242553
+    second: gradius_core__0
+  - first:
+      213: 927678538683036752
+    second: gradius_core__1
+  - first:
+      213: -7382103543392970526
+    second: gradius_core__2
+  - first:
+      213: -5311504583435387999
+    second: gradius_core__3
+  - first:
+      213: -6933761628083618462
+    second: gradius_core__4
+  - first:
+      213: 7518289532909446147
+    second: gradius_core__5
+  - first:
+      213: -9126287861936528887
+    second: gradius_core__6
+  - first:
+      213: 4032202248704310408
+    second: gradius_core__7
+  - first:
+      213: 5023302605175259598
+    second: gradius_core__8
+  - first:
+      213: 8578574166955810432
+    second: gradius_core__9
+  - first:
+      213: -178267498062280316
+    second: gradius_core__10
+  - first:
+      213: 6833515541573616053
+    second: gradius_core__11
+  - first:
+      213: 1388948497756855629
+    second: gradius_core__12
+  - first:
+      213: -5159047090729537131
+    second: gradius_core__13
+  - first:
+      213: 2449251012964518336
+    second: gradius_core__14
+  - first:
+      213: 4127257085142904
+    second: gradius_core__15
+  - first:
+      213: -6268843406081054954
+    second: gradius_core__16
+  - first:
+      213: -4791334368298389650
+    second: gradius_core__17
+  - first:
+      213: 2153973118950985599
+    second: gradius_core__18
+  - first:
+      213: 2476717990412912535
+    second: gradius_core__19
+  - first:
+      213: -3289956283076730973
+    second: gradius_core__20
+  - first:
+      213: -3706740780747317586
+    second: gradius_core__21
+  - first:
+      213: -3030326648784842805
+    second: gradius_core__22
+  - first:
+      213: 6379428705999633332
+    second: gradius_core__23
+  - first:
+      213: 4801196854103356604
+    second: gradius_core__24
+  - first:
+      213: 5268036132848740059
+    second: gradius_core__25
+  - first:
+      213: -829698498615955495
+    second: gradius_core__26
+  - first:
+      213: 8759962950952347510
+    second: gradius_core__27
+  - first:
+      213: -6815440688201057419
+    second: gradius_core__28
+  - first:
+      213: 2962390641181562636
+    second: gradius_core__29
+  - first:
+      213: 8105556030419301760
+    second: gradius_core__30
+  - first:
+      213: 5997946959194315846
+    second: gradius_core__31
+  - first:
+      213: -8069206396516659137
+    second: gradius_core__32
+  - first:
+      213: -465268693900231359
+    second: gradius_core__33
+  - first:
+      213: 2098555573251008800
+    second: gradius_core__34
+  - first:
+      213: -4861817678723118717
+    second: gradius_core__35
+  - first:
+      213: 4181307648603888966
+    second: gradius_core__36
+  - first:
+      213: 643207265544279512
+    second: gradius_core__37
+  - first:
+      213: -6790813839125118364
+    second: gradius_core__38
+  - first:
+      213: -846397235378007431
+    second: gradius_core__39
+  - first:
+      213: -4504794597762964760
+    second: gradius_core__40
+  - first:
+      213: 3859814155045561637
+    second: gradius_core__41
+  - first:
+      213: -6113429619966439355
+    second: gradius_core__42
+  - first:
+      213: -2557263676315294243
+    second: gradius_core__43
+  - first:
+      213: -4006001297949791209
+    second: gradius_core__44
+  - first:
+      213: -1637829842515004984
+    second: gradius_core__45
+  - first:
+      213: 2733421487148271678
+    second: gradius_core__46
+  - first:
+      213: 3543900353927833145
+    second: gradius_core__47
+  - first:
+      213: 818083970651705089
+    second: gradius_core__48
+  - first:
+      213: 7725369649307564528
+    second: gradius_core__49
+  - first:
+      213: -7578351959040797732
+    second: gradius_core__50
+  - first:
+      213: 6603214349840410026
+    second: gradius_core__51
+  - first:
+      213: 2303363088463971504
+    second: gradius_core__52
+  - first:
+      213: 4947252530669721341
+    second: gradius_core__53
+  - first:
+      213: 6986575377619407848
+    second: gradius_core__54
+  - first:
+      213: 3896309585109784802
+    second: gradius_core__55
+  - first:
+      213: 8742169005707389703
+    second: gradius_core__56
+  - first:
+      213: 6698563433534295978
+    second: gradius_core__57
+  - first:
+      213: -5712343107965367612
+    second: gradius_core__58
+  - first:
+      213: 2039274509114870872
+    second: gradius_core__59
+  - first:
+      213: 4453128665835107659
+    second: gradius_core__60
+  - first:
+      213: -1014149843131554025
+    second: gradius_core__61
+  - first:
+      213: -2694540523766371564
+    second: gradius_core__62
+  - first:
+      213: 6223760174610162237
+    second: gradius_core__63
+  - first:
+      213: -1717463542516410005
+    second: gradius_core__64
+  - first:
+      213: 3908975518833580998
+    second: gradius_core__65
+  - first:
+      213: -888023869000908000
+    second: gradius_core__66
+  - first:
+      213: 3921653278296726098
+    second: gradius_core__67
+  - first:
+      213: 7714588752997181804
+    second: gradius_core__68
+  - first:
+      213: -6017200088531513521
+    second: gradius_core__69
+  - first:
+      213: -7048546519622017858
+    second: gradius_core__70
+  - first:
+      213: 8718554790776273330
+    second: gradius_core__71
+  - first:
+      213: 6855076727311439301
+    second: gradius_core__72
+  - first:
+      213: 1969739333469538207
+    second: gradius_core__73
+  - first:
+      213: -2141119153789300512
+    second: gradius_core__74
+  - first:
+      213: -376598098159794709
+    second: gradius_core__75
+  - first:
+      213: 1043985525485803473
+    second: gradius_core__76
+  - first:
+      213: -5813348517646807476
+    second: gradius_core__77
+  - first:
+      213: 5200082348803696151
+    second: gradius_core__78
+  - first:
+      213: 2239373332885864142
+    second: gradius_core__79
+  - first:
+      213: 2490795423668701696
+    second: gradius_core__80
+  - first:
+      213: 6960796082663620226
+    second: gradius_core__81
+  - first:
+      213: 3747377022252419233
+    second: gradius_core__82
+  - first:
+      213: 8135173219864272927
+    second: gradius_core__83
+  - first:
+      213: 1249438508191154353
+    second: gradius_core__84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gradius_core__0
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 231
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca031bd23f912bd0800000000000000
+      internalID: -2656667264399242553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 231
+        width: 33
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054b4f347b6cfdc00800000000000000
+      internalID: 927678538683036752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__2
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 231
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8d8e870ff7d8990800000000000000
+      internalID: -7382103543392970526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__3
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 231
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab797119beb946b0800000000000000
+      internalID: -5311504583435387999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__4
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 226
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d77d0398456cf90800000000000000
+      internalID: -6933761628083618462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__5
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 237
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304ea9f1f74565860800000000000000
+      internalID: 7518289532909446147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__6
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 221
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902605fea89e85180800000000000000
+      internalID: -9126287861936528887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__7
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 221
+        width: 50
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c3d88e49245f730800000000000000
+      internalID: 4032202248704310408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__8
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 221
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec104c4da1b56b540800000000000000
+      internalID: 5023302605175259598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__9
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 221
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e5ebce0c73d0770800000000000000
+      internalID: 8578574166955810432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__10
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 206
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489000fa7aaa68df0800000000000000
+      internalID: -178267498062280316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__11
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 183
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b14b96fd2685de50800000000000000
+      internalID: 6833515541573616053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__12
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 183
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d1c1cbc49864310800000000000000
+      internalID: 1388948497756855629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__13
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 181
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591bd8931026768b0800000000000000
+      internalID: -5159047090729537131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__14
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 183
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c90481d1dc7df120800000000000000
+      internalID: 2449251012964518336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__15
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 183
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877e47ce7b9ae0000800000000000000
+      internalID: 4127257085142904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__16
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 183
+        width: 11
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6172dfbc2289009a0800000000000000
+      internalID: -6268843406081054954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__17
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 181
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f247117c2c18db0800000000000000
+      internalID: -4791334368298389650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__18
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 181
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f40d2b32374ed10800000000000000
+      internalID: 2153973118950985599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__19
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 159
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797816bd3e11f5220800000000000000
+      internalID: 2476717990412912535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__20
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 183
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af95a4013ab752d0800000000000000
+      internalID: -3289956283076730973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__21
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 189
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae1a1926e20f8cc0800000000000000
+      internalID: -3706740780747317586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__22
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 181
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf87c1e7fd12f5d0800000000000000
+      internalID: -3030326648784842805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__23
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 183
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbb903cb98488850800000000000000
+      internalID: 6379428705999633332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__24
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 186
+        width: 34
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4bd89d91741a240800000000000000
+      internalID: 4801196854103356604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__25
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 170
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd62f5a93f2db1940800000000000000
+      internalID: 5268036132848740059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__26
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 154
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df22578c915c74f0800000000000000
+      internalID: -829698498615955495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__27
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 154
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677e81144e3a19970800000000000000
+      internalID: 8759962950952347510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__28
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 157
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b3808cdc0ba61a0800000000000000
+      internalID: -6815440688201057419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__29
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 158
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07919db7968c1920800000000000000
+      internalID: 2962390641181562636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__30
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 154
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085fa2cb348bc7070800000000000000
+      internalID: 8105556030419301760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__31
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 158
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c596c1bfcfc3350800000000000000
+      internalID: 5997946959194315846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__32
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 163
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30905ce88b640090800000000000000
+      internalID: -8069206396516659137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__33
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 161
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d77f686980b89f0800000000000000
+      internalID: -465268693900231359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__34
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 163
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029ea0ddc219f1d10800000000000000
+      internalID: 2098555573251008800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__35
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 153
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3898ef8849a578cb0800000000000000
+      internalID: -4861817678723118717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__36
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 144
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d98a3272df60a30800000000000000
+      internalID: 4181307648603888966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__37
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 153
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d597b3a9912de800800000000000000
+      internalID: 643207265544279512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__38
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4620427eace22c1a0800000000000000
+      internalID: -6790813839125118364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__39
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972db66e23ef044f0800000000000000
+      internalID: -846397235378007431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__40
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 137
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e26d364e21cb71c0800000000000000
+      internalID: -4504794597762964760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__41
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 138
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525e38a1680d09530800000000000000
+      internalID: 3859814155045561637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__42
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 134
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5409c86a62cb82ba0800000000000000
+      internalID: -6113429619966439355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__43
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 133
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5a7304c36c28cd0800000000000000
+      internalID: -2557263676315294243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__44
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 127
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ce2f15b03d768c0800000000000000
+      internalID: -4006001297949791209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__45
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 128
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1fb529f624549e0800000000000000
+      internalID: -1637829842515004984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__46
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 130
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3884ea3c501fe520800000000000000
+      internalID: 2733421487148271678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__47
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 137
+        width: 32
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936ef3378967e2130800000000000000
+      internalID: 3543900353927833145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__48
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 96
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10fc223790b6a5b00800000000000000
+      internalID: 818083970651705089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__49
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 99
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9bf89e3c6063b60800000000000000
+      internalID: 7725369649307564528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__50
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 110
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3dc7a8b0944d690800000000000000
+      internalID: -7578351959040797732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__51
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 101
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5eff1477453ab50800000000000000
+      internalID: 6603214349840410026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__52
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 93
+        width: 14
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b444a4768037ff10800000000000000
+      internalID: 2303363088463971504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__53
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 111
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df698b807fb28a440800000000000000
+      internalID: 4947252530669721341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__54
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 112
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3de7b1a4d45f060800000000000000
+      internalID: 6986575377619407848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__55
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 114
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e81b639ce8721630800000000000000
+      internalID: 3896309585109784802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__56
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 117
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b6e97846c625970800000000000000
+      internalID: 8742169005707389703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__57
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 98
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf8b39c3f316fc50800000000000000
+      internalID: 6698563433534295978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__58
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 103
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cac296653ea9b0b0800000000000000
+      internalID: -5712343107965367612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__59
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 95
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c0d4b8c55fc4c10800000000000000
+      internalID: 2039274509114870872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__60
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 96
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45f53a8de0bccd30800000000000000
+      internalID: 4453128665835107659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__61
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 98
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717202347140de1f0800000000000000
+      internalID: -1014149843131554025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__62
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 97
+        width: 34
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ba2008ba11b9ad0800000000000000
+      internalID: -2694540523766371564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__63
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 83
+        width: 34
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32acd667ec3f5650800000000000000
+      internalID: 6223760174610162237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__64
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 53
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6910a1f1085a28e0800000000000000
+      internalID: -1717463542516410005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__65
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 54
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb16c316887f3630800000000000000
+      internalID: 3908975518833580998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__66
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 55
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02302200ffa1da3f0800000000000000
+      internalID: -888023869000908000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__67
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 55
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a5f19f0e28c6630800000000000000
+      internalID: 3921653278296726098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__68
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 54
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69ee92e899bf0b60800000000000000
+      internalID: 7714588752997181804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__69
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 25
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f41a4666c9e7ca0800000000000000
+      internalID: -6017200088531513521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__70
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 24
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc1d1309488e2e90800000000000000
+      internalID: -7048546519622017858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__71
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 25
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9fffaa3678ef870800000000000000
+      internalID: 8718554790776273330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__72
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 24
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c51277b6ff122f50800000000000000
+      internalID: 6855076727311439301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__73
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 23
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f970197dc7be55b10800000000000000
+      internalID: 1969739333469538207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__74
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 26
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e09a9849773942e0800000000000000
+      internalID: -2141119153789300512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__75
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 24
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be50918660e06caf0800000000000000
+      internalID: -376598098159794709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__76
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 24
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d71b3ddd4bfc7e00800000000000000
+      internalID: 1043985525485803473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__77
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 4
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e4e1ad256d25fa0800000000000000
+      internalID: -5813348517646807476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__78
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 4
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716293358576a2840800000000000000
+      internalID: 5200082348803696151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__79
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 4
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecef42a7e2ad31f10800000000000000
+      internalID: 2239373332885864142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__80
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 3
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a01f3bd35119220800000000000000
+      internalID: 2490795423668701696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__81
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 3
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e78154827b99060800000000000000
+      internalID: 6960796082663620226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__82
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 6
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a801da1c8b510430800000000000000
+      internalID: 3747377022252419233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__83
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 4
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10e74401f0f5e070800000000000000
+      internalID: 8135173219864272927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gradius_core__84
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 3
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b08d6114b5e65110800000000000000
+      internalID: 1249438508191154353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 281bdeadee253d540b0348dc1d7f4b8c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      gradius_core__0: -2656667264399242553
+      gradius_core__1: 927678538683036752
+      gradius_core__10: -178267498062280316
+      gradius_core__11: 6833515541573616053
+      gradius_core__12: 1388948497756855629
+      gradius_core__13: -5159047090729537131
+      gradius_core__14: 2449251012964518336
+      gradius_core__15: 4127257085142904
+      gradius_core__16: -6268843406081054954
+      gradius_core__17: -4791334368298389650
+      gradius_core__18: 2153973118950985599
+      gradius_core__19: 2476717990412912535
+      gradius_core__2: -7382103543392970526
+      gradius_core__20: -3289956283076730973
+      gradius_core__21: -3706740780747317586
+      gradius_core__22: -3030326648784842805
+      gradius_core__23: 6379428705999633332
+      gradius_core__24: 4801196854103356604
+      gradius_core__25: 5268036132848740059
+      gradius_core__26: -829698498615955495
+      gradius_core__27: 8759962950952347510
+      gradius_core__28: -6815440688201057419
+      gradius_core__29: 2962390641181562636
+      gradius_core__3: -5311504583435387999
+      gradius_core__30: 8105556030419301760
+      gradius_core__31: 5997946959194315846
+      gradius_core__32: -8069206396516659137
+      gradius_core__33: -465268693900231359
+      gradius_core__34: 2098555573251008800
+      gradius_core__35: -4861817678723118717
+      gradius_core__36: 4181307648603888966
+      gradius_core__37: 643207265544279512
+      gradius_core__38: -6790813839125118364
+      gradius_core__39: -846397235378007431
+      gradius_core__4: -6933761628083618462
+      gradius_core__40: -4504794597762964760
+      gradius_core__41: 3859814155045561637
+      gradius_core__42: -6113429619966439355
+      gradius_core__43: -2557263676315294243
+      gradius_core__44: -4006001297949791209
+      gradius_core__45: -1637829842515004984
+      gradius_core__46: 2733421487148271678
+      gradius_core__47: 3543900353927833145
+      gradius_core__48: 818083970651705089
+      gradius_core__49: 7725369649307564528
+      gradius_core__5: 7518289532909446147
+      gradius_core__50: -7578351959040797732
+      gradius_core__51: 6603214349840410026
+      gradius_core__52: 2303363088463971504
+      gradius_core__53: 4947252530669721341
+      gradius_core__54: 6986575377619407848
+      gradius_core__55: 3896309585109784802
+      gradius_core__56: 8742169005707389703
+      gradius_core__57: 6698563433534295978
+      gradius_core__58: -5712343107965367612
+      gradius_core__59: 2039274509114870872
+      gradius_core__6: -9126287861936528887
+      gradius_core__60: 4453128665835107659
+      gradius_core__61: -1014149843131554025
+      gradius_core__62: -2694540523766371564
+      gradius_core__63: 6223760174610162237
+      gradius_core__64: -1717463542516410005
+      gradius_core__65: 3908975518833580998
+      gradius_core__66: -888023869000908000
+      gradius_core__67: 3921653278296726098
+      gradius_core__68: 7714588752997181804
+      gradius_core__69: -6017200088531513521
+      gradius_core__7: 4032202248704310408
+      gradius_core__70: -7048546519622017858
+      gradius_core__71: 8718554790776273330
+      gradius_core__72: 6855076727311439301
+      gradius_core__73: 1969739333469538207
+      gradius_core__74: -2141119153789300512
+      gradius_core__75: -376598098159794709
+      gradius_core__76: 1043985525485803473
+      gradius_core__77: -5813348517646807476
+      gradius_core__78: 5200082348803696151
+      gradius_core__79: 2239373332885864142
+      gradius_core__8: 5023302605175259598
+      gradius_core__80: 2490795423668701696
+      gradius_core__81: 6960796082663620226
+      gradius_core__82: 3747377022252419233
+      gradius_core__83: 8135173219864272927
+      gradius_core__84: 1249438508191154353
+      gradius_core__9: 8578574166955810432
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
